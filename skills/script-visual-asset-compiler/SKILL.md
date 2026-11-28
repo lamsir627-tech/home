@@ -17,12 +17,23 @@ The default final output is Chinese, production-oriented, and ready for image ge
 
 If `$cinematic-video-prompt-compiler` is available and the user also wants full cinematic shot prompts, use it as the companion skill after this asset extraction. Do not depend on it for the core asset inventory.
 
+## 首次完整读取与续作复用
+
+主 agent 首次使用本技能时完整读取本 `SKILL.md`、本轮适用的硬规则引用及当前项目标准，并按[完整阅读、版本复用与最小任务包](<C:/Users/Administrator/.codex/skills/universal-storyboard-breakdown/references/two-round-delivery.md#完整阅读版本复用与最小任务包>)完成首次全剧熟读、source hash/已读范围记录，以及剧情、空间、道具与首末态台账。版本与依赖未变且读证可回查时复用已加载资料；源文、规则或素材变化时撤回受影响结论并增量复核，缺证或冲突回原文。hash/缓存不等于语义通过，岗位分工不免除独立审核。
+
+需要补充制作资料或案例时，读取 [references/rag-retrieval.md](references/rag-retrieval.md)，以技术 ID `script-visual-asset-compiler` 检索。RAG 不替代核心硬规则、首次全剧阅读或剧本事实。
+
+## 默认分级制作与独立审核
+
+常规短剧制作默认由 Codex 负责全部获授权的资产、站位图、音频和完整视频提示词制作、自检与返修，Antigravity 负责独立审核；执行[Codex 制作与 Antigravity 独立审核](<C:/Users/Administrator/.codex/skills/universal-storyboard-breakdown/references/antigravity-review.md>)。向新建或已有视频节点写入非空正文前，必须取得绑定本组及当前输入版本/hash 的真实 PASS，并核对实际拟引用；缺证、未审或 FAIL 时不写正文，空占位节点按本次授权处理。用户明确只做站位图、另定分工或只要本地草稿时，以本次要求为准；纯问答不触发外部审核，视频默认不生成。
+
 ## Reference Files
 
 Read only the files needed for the current task:
 
 | File | Read when |
 |------|-----------|
+| `references/rag-retrieval.md` | When retrieving supplementary production rules, asset cases, photography/lighting, or wiki material through the local skill RAG. |
 | `references/cinematic/integration-rules.md` | When applying cinematic quality to extracted assets, deciding asset-safe vs full cinematic treatment, or resolving conflicts between clean reference assets and dramatic frames. |
 | `references/cinematic/style-amplification.md` | When the user asks for stronger stylization, live-action film stills, 真人电影, 影视风格, 玄幻低饱和, style not obvious enough, character casting plates, or visualized systems such as zodiac / MBTI. |
 | `references/cinematic/scene-shot-prompt-grammar.md` | When compiling stylized scene plates, derived scene views, storyboard frames, cinematic keyframes, or unifying scene / shot prompt format from a prompt-style reference. |
