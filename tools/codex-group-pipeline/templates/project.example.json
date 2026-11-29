@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "project": "replace-with-actual-project-id",
+  "root": "D:/replace-with-actual-project-root",
+  "adapterPath": "D:/replace-with-reviewed-project-adapter.py",
+  "toolFiles": [],
+  "platform": {"name": "replace-with-project-platform", "canvasId": "replace-with-actual-canvas-id"},
+  "inputs": [
+    {"id":"script","role":"script","path":"D:/replace-with-source.docx","sha256":"REPLACE_WITH_ACTUAL_SHA256"},
+    {"id":"rules","role":"rules","path":"D:/replace-with-current-standard.md","sha256":"REPLACE_WITH_ACTUAL_SHA256"},
+    {"id":"assets","role":"asset_inventory","path":"D:/replace-with-asset-inventory.json","sha256":"REPLACE_WITH_ACTUAL_SHA256"},
+    {"id":"reading","role":"reading_record","path":"D:/replace-with-real-reading-record.json","sha256":"REPLACE_WITH_ACTUAL_SHA256"},
+    {"id":"states","role":"continuity_ledger","path":"D:/replace-with-continuity-ledger.json","sha256":"REPLACE_WITH_ACTUAL_SHA256"}
+  ],
+  "authorization": {"writeVideoPrompt":true,"generateVideo":false},
+  "generateVideo": false
+}

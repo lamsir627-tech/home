@@ -10,3 +10,15 @@
 
 仓库原文与本机来源按字节核对；Windows绝对链接属于本机工作环境，仓库阅读按上方相对入口。R4及更早标准保留历史备查。同步清单见[sync-manifest.json](sync-manifest.json)；Obsidian原文由本机后台worker同步，GitHub按明确同步请求发布。
 
+
+
+## 默认流程与部署文件
+
+全部新短剧项目默认采用 [Codex按组后台制作与Ant审核](skills/universal-storyboard-breakdown/references/codex-background-pipeline.md)：Codex制作/返修，程序执行固定校验与等待，当前版本真实Ant PASS及生产门禁通过后才写回并逐项回读，默认不生成视频。新项目先登记真实原文、资产、状态和受审适配器，不套用示例项目配置。
+
+- [部署代码与使用说明](tools/codex-group-pipeline/README.md)
+- [新项目模板](tools/codex-group-pipeline/templates/project.example.json)
+- [公开代码压缩包](tools/codex-group-pipeline/codex-group-pipeline.zip)
+
+D盘为本机实际运行位置；此仓库及Obsidian为同步副本。受控写入门禁已接入指定流程，其他MCP/CLI直接写路径未全局隔离。token降耗比例仍待同规模生产验证。
+

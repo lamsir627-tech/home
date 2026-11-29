@@ -1,593 +1,856 @@
 {
   "schemaVersion": 1,
-  "syncedDate": "2026-11-28",
+  "syncedDate": "2026-11-29",
   "repository": "lamsir627-tech/home",
   "branch": "main",
-  "managedCodexFiles": 50,
-  "managedSourceFiles": 77,
-  "fileCountExcludingManifest": 82,
+  "managedCodexFiles": 52,
+  "managedSourceFiles": 95,
+  "fileCountExcludingManifest": 104,
   "files": [
     {
-      "path": "projects/重生7-18/规则备份/20261122_agent验收执行优化_R4/项目_工业级定稿验收标准_R4.md",
-      "size": 21507,
-      "sha256": "23a161a1274bf8b441bc165f7460e9b3cf925ebe247770e59eb33dc9ca674093",
-      "gitBlobSHA": "b035f3ef305a36fcc84ab926c8185ab7e70e914f",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则备份\\20261122_agent验收执行优化_R4\\项目_工业级定稿验收标准_R4.md"
-    },
-    {
-      "path": "config/codex/AGENTS.md",
-      "size": 15510,
-      "sha256": "1ef54444ab01a8f034a0e98510519de660b0fe5ca1cd752403c55ff8b5ea4a95",
-      "gitBlobSHA": "f35a1683927fdd1f480872f0a68a8d271c22977c",
-      "source": "C:\\Users\\Administrator\\.codex\\AGENTS.md"
-    },
-    {
-      "path": "projects/重生7-18/工业级定稿验收标准.md",
-      "size": 26645,
-      "sha256": "0b3ede87ce02b3213b2a3257eb494270c9fa65c669f618c79e0087b76805983c",
-      "gitBlobSHA": "ab96ca9d03a9dbbb266cb873a1d737d3e16d5d03",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\工业级定稿验收标准.md"
-    },
-    {
-      "path": "projects/重生7-18/规则备份/20261121_返修图独立重出/项目_工业级定稿验收标准_R3.md",
-      "size": 20514,
-      "sha256": "1f5354102dd5dbb20504ed019244309c412c3603c58cc76cbe055d138ef1fbcd",
-      "gitBlobSHA": "26f0ad8ca2213a620b29afd1c6b285de427122c0",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则备份\\20261121_返修图独立重出\\项目_工业级定稿验收标准_R3.md"
-    },
-    {
-      "path": "projects/重生7-18/规则备份/20261121_agent验收执行优化/项目_工业级定稿验收标准_R2.md",
-      "size": 13862,
-      "sha256": "6fe9d43fa69947c2a563bccb587238cc8066a01e97ea2248a296c9364fdf67aa",
-      "gitBlobSHA": "e9baa37aee561ce3b8043a73bae74cd8ce380dad",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则备份\\20261121_agent验收执行优化\\项目_工业级定稿验收标准_R2.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/agents/openai.yaml",
-      "size": 395,
-      "sha256": "6688c06654ed77d1933004712107b98cb7b808ee350d4926a57bcdbee7872407",
-      "gitBlobSHA": "a8b1dfe073d2f84e0dd7e0bfdcb1cd88c66f2d2e",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\agents\\openai.yaml"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/canvas/generic-canvas-blueprint.md",
-      "size": 5853,
-      "sha256": "4d2df8370c907d5e7fbe2630370ffc8a1f0b7b063a1614a979031b4abd7031e3",
-      "gitBlobSHA": "21c26927dfad8e1f071c663b914fcaa7210460f1",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\canvas\\generic-canvas-blueprint.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/anti-slop-system.md",
-      "size": 7954,
-      "sha256": "ef0ebae6b439c49563d07790536d6aa57f577d36f7e9be06e04d8cff2a5409d1",
-      "gitBlobSHA": "8e447ff8c070613e694a3afa03d273308b866b13",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\anti-slop-system.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/integration-rules.md",
-      "size": 7347,
-      "sha256": "45f5e0c985d8cec79c649d9263dde3cee622fe18a0585c34c9a1789339b5ae01",
-      "gitBlobSHA": "d1f87e45e8c62595aa6fe78417a7e4aa316db6cf",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\integration-rules.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/look-card-and-transfer.md",
-      "size": 3947,
-      "sha256": "d80f186b9fbd03e3af00be86e811bf699fd88595acc247aa7dda7cfedc5162bd",
-      "gitBlobSHA": "2ea79fccfdf64361867e896c031be6e76c8ebbed",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\look-card-and-transfer.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/model-adapters.md",
-      "size": 4277,
-      "sha256": "3ab0e84aa717998682b335572c6b4f6de40136541189b61384bea256dd1dc7d1",
-      "gitBlobSHA": "ab41431bd906dcb06054f8cfa58f956172ab39ea",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\model-adapters.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/params-reference.md",
-      "size": 22139,
-      "sha256": "e69388d2acc4c2f7df5b1570f95303bb7c5b42a325ea72f7c9598c4c2d4ba808",
-      "gitBlobSHA": "9cf00c8737aaa7fafb83fa4df150eceb9620585c",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\params-reference.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/presets-reference.md",
-      "size": 29246,
-      "sha256": "899b5df5cf6fa419545afc5747132bbf6d6e8ddf40f47c4bab509303ede958a5",
-      "gitBlobSHA": "87bdd866e31ff76f8f7c9899592e623dcd266890",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\presets-reference.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/recipes-reference.md",
-      "size": 3252,
-      "sha256": "6761290d33d74916d58a09c20c1617aab3763b8db123c155258d066492394116",
-      "gitBlobSHA": "b9d1c96137d4104a198f37a5ac1278ace13bf06a",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\recipes-reference.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/scene-shot-prompt-grammar.md",
-      "size": 8054,
-      "sha256": "f7c65ef63d04a28104776bfffa69db0de58f591852cf4c612dd118b3f45a9a6e",
-      "gitBlobSHA": "c96e58ce852faa95cdfff4d3333300863f599611",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\scene-shot-prompt-grammar.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/cinematic/style-amplification.md",
-      "size": 8095,
-      "sha256": "83bdc21aa5c3dc63a942a480a87b0cae5927a276c4a45095bc2e78fe7a83dd3c",
-      "gitBlobSHA": "97e098733a5235ba0d35e96aca2e7c7747ec6724",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\style-amplification.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/production/asset-taxonomy-and-profiles.md",
-      "size": 6740,
-      "sha256": "95d1c54be28034e1439340b29208e96182807a63c52789e6b163bd5f5c707fd5",
-      "gitBlobSHA": "f89b84b64d45c4a3edec8ca92e62789e2ae23d72",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\asset-taxonomy-and-profiles.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/production/character-costume-workflow.md",
-      "size": 5910,
-      "sha256": "1b080b06ec2a32bdb8172d30441d3f83f17e9d11c87885f6da665dc0708e5267",
-      "gitBlobSHA": "86eb471924aa51431d15ec9f2d679930f8dd062b",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\character-costume-workflow.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/production/codex-image-generation.md",
-      "size": 4492,
-      "sha256": "bbc73e1078ca6d8282d6cbd17afa197caa14e4774ff773021a014020a92cd5f6",
-      "gitBlobSHA": "1df0c0deddae38720f90ebd5b5d65dd377675b37",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\codex-image-generation.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/production/director-intake-and-creative-baseline.md",
-      "size": 3691,
-      "sha256": "fa70ee88070362bd383381810040b10ea6a0443ef9f09382890888ef3a087776",
-      "gitBlobSHA": "5c2ed97f6ed8b819765e337a97f44b0c5c57760d",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\director-intake-and-creative-baseline.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/production/emotion-curve.md",
-      "size": 2455,
-      "sha256": "f6cfc98a10099434e980228bee292650c127e2bac4fd7734529cb9f4000d1889",
-      "gitBlobSHA": "502f0a606b3dcfcdb853468fa1719f9b51165351",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\emotion-curve.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/production/output-templates.md",
-      "size": 2924,
-      "sha256": "dafa95f92f0951d02f57a4953e7e534fd19a7e3ef247212700f7d3a7de445531",
-      "gitBlobSHA": "2ae1dbedd82b74a1aaa581cb6707ffe4b8147379",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\output-templates.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/production/prompt-document-compiler.md",
-      "size": 5314,
-      "sha256": "6a61cf2e82fb5c9e69bc7f6685b34685a42ba92e28e9cf73c6ac45df47e3fb99",
-      "gitBlobSHA": "a034af87ee158d2bb8ab69bd910d10aa14334cf1",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\prompt-document-compiler.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/production/prop-dossier-mode.md",
-      "size": 3318,
-      "sha256": "180b12332e6688febb548dabf7b01254afb29fba3ec7027928629b583d28034b",
-      "gitBlobSHA": "860184041d78fbb9ec8567c88ed7487265bba30f",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\prop-dossier-mode.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/references/rag-retrieval.md",
-      "size": 1790,
-      "sha256": "82f3dbb1357d21d1ae4264ee3333e8c5e0654b90bcbbc3fa954e2fa2184cbb5e",
-      "gitBlobSHA": "20ad4bd36e5140b69a649876d3dc65458b1e2ca3",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\rag-retrieval.md"
-    },
-    {
-      "path": "skills/script-visual-asset-compiler/SKILL.md",
-      "size": 39162,
-      "sha256": "cf218630655cfd0bccca7cc7d7711d95d785ea388e8dfe414bfea0e8cfe11f1e",
-      "gitBlobSHA": "697fa29015975abe441b6f13c309acea2f045145",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\SKILL.md"
-    },
-    {
-      "path": "skills/chaifen-fenjing-30s/references/rag-retrieval.md",
-      "size": 1859,
-      "sha256": "1584ba4743f0036163efe674e60953a254d5b2107dec7e1d270f53ca03f34e27",
-      "gitBlobSHA": "71ec5603bb729440691517ecb4e7b7dab8ac849d",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\chaifen-fenjing-30s\\references\\rag-retrieval.md"
-    },
-    {
-      "path": "skills/chaifen-fenjing-30s/SKILL.md",
-      "size": 45128,
-      "sha256": "e9a5eb33569ce55d6c2f4921b1180eaceb615f0433f713bdf875e7726015c7c4",
-      "gitBlobSHA": "ef1854688e67afd051cf027a7d8a35d3ec67f63c",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\chaifen-fenjing-30s\\SKILL.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/agents/openai.yaml",
-      "size": 563,
-      "sha256": "4afb4b2d6e778ea1522fe72270c223b302ed8f39612c6765c244354264fc6c80",
-      "gitBlobSHA": "4ba6f03d1d3b879eb4dfccc7d250b8d86ebd9a60",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\agents\\openai.yaml"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/antigravity-review.md",
-      "size": 8761,
-      "sha256": "2b518573f8c12b0791fa1ecf93107ab0e984c2d491c9d36f420b7b30d0ca4406",
-      "gitBlobSHA": "af28b6410987d0b3532d890e07015777f3cc88b8",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\antigravity-review.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/aspect-ratio-and-composition.md",
-      "size": 8335,
-      "sha256": "f55a8a178063a289e9d9f317badc0e50f7293e910d1759a65cd364454c89f0ce",
-      "gitBlobSHA": "45c6ac4ac396699e90b1f13596df6918fd39362e",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\aspect-ratio-and-composition.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/final-delivery-format.md",
-      "size": 15843,
-      "sha256": "5917f7f11fc8aa918abf20f45e33fac496a0d3df8f2b375ade79d5c8d2b6dd2d",
-      "gitBlobSHA": "dc1069406c8ee08c0baa2c2f89c7350abd1ca1ba",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\final-delivery-format.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/full-script-mode.md",
-      "size": 28806,
-      "sha256": "45c154a7eacd18d33e0b0d8f765d702181dd45cc42a4b3eea03d388ea4c64b8e",
-      "gitBlobSHA": "322e159f5b7fed6caabd7219a61fef3183601c53",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\full-script-mode.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/global-asset-control.md",
-      "size": 28942,
-      "sha256": "50bb214f7aea4ae1489de67e597e9d5465fce423810721b8beea67adec89507d",
-      "gitBlobSHA": "27628d9fa620971a6079b090725813c9a0b2fe3d",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\global-asset-control.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/industrial-admission.md",
-      "size": 5714,
-      "sha256": "cd2c9333ed35a0f2b3737dff7f594287c8b208466b23867c39296167c7e4a758",
-      "gitBlobSHA": "c95c890081441002f5888e1b07de6b83a941766d",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\industrial-admission.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/lark-base-asset-delivery.md",
-      "size": 8706,
-      "sha256": "775f6063d6dbc2a70d2a7849f2bdcda75e90463aa8b2bd47c97642ff13c41301",
-      "gitBlobSHA": "74762e4bbcaf7659d0c08091473f56c7db56f888",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\lark-base-asset-delivery.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/libtv-cli-delivery.md",
-      "size": 15556,
-      "sha256": "e4b6ec537c4c3b08325b2da4ae8de668a80fb9d467c653c50438f914f69d35d1",
-      "gitBlobSHA": "bb12c0a2f7cd3843319414519196dc7530a05d4b",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\libtv-cli-delivery.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/lighting-and-color-optimization.md",
-      "size": 8180,
-      "sha256": "437a16522ba1157273bd23837876aeddc7e0922223fe58bb3f7a6c6e5fac127a",
-      "gitBlobSHA": "a28d03f1d730bd0c2f82db6109f1241960410644",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\lighting-and-color-optimization.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/long-text-workflow.md",
-      "size": 19650,
-      "sha256": "e72a6ed6050945ad01d90e29ebb9bbfd747b29b698fd5bbce7309f3165340ccc",
-      "gitBlobSHA": "3ebc6fc562007483070e42cebd7a5e3d4083d281",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\long-text-workflow.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/microexpression-and-emotion-intensity.md",
-      "size": 18695,
-      "sha256": "8ed87eec1a99b81a3a8ab26596622d118aad37e21356ffced221f3c93012650d",
-      "gitBlobSHA": "310841c1872426006afcb5ac8ab5164271964d05",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\microexpression-and-emotion-intensity.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/narrative-evidence-and-state.md",
-      "size": 6387,
-      "sha256": "b0c45e5d79aa5a5629205e08749ade23991228d20a0efcb4b56807d921d55a15",
-      "gitBlobSHA": "ba01314700b2d295b0542fd6bc761b5094204e26",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\narrative-evidence-and-state.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/review-mechanisms.md",
-      "size": 34149,
-      "sha256": "3600d4a46e62c124025ff858b1601fc78f360d0f6f19db4f7c4ba144bbbc3851",
-      "gitBlobSHA": "58cf04e5063b69144927df9bde06de5e67394a6f",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\review-mechanisms.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/shot-space-checks.md",
-      "size": 8191,
-      "sha256": "7deba6296ecb31494888967389cee74b0a18becfa6a5a068f2821c4e4bf04ca7",
-      "gitBlobSHA": "2301249f1b9896a0ef025fd0e9dcf0479376ff39",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\shot-space-checks.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/source-text-and-shot-rules.md",
-      "size": 68748,
-      "sha256": "e626cce8919cfc4c8ef3a615558db92e555ad4809daded73b370a1cd05e4ab2f",
-      "gitBlobSHA": "b789e877ea22df4ebd2d747d950ab04abe2ca0c7",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\source-text-and-shot-rules.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/storyboard-contract.md",
-      "size": 32484,
-      "sha256": "294389242a937c2af5c2e863567e62fa4b203c2ea681c4d78866f750effb6e27",
-      "gitBlobSHA": "fdb4716b18129b6a7e8f2bbeee7f4b7deaf9b2ac",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\storyboard-contract.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/two-round-delivery.md",
-      "size": 27279,
-      "sha256": "a6ba3f4507548b9208c8211a2604c116e6c07043b4711f5635e283cc976e9b5d",
-      "gitBlobSHA": "c5b4feebb1259a1d33090a0e77fa153d6c82c15a",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\two-round-delivery.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/references/video-texture-style-options.md",
-      "size": 8527,
-      "sha256": "a14a2898c8c7f35abf6d5e5f8dc3288e67771c002e8ad8dce92a76669241b803",
-      "gitBlobSHA": "f2e69451ac5944079b5f993c82a4380325bb8903",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\video-texture-style-options.md"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/scripts/build_source_ledger.py",
-      "size": 12313,
-      "sha256": "f86186be6e84928e4cdfe20411fdb3cd9f35ba6da20d82fe3e773058acd98e35",
-      "gitBlobSHA": "c41890c2b415b25b8e57d695f75f074ec35b35a1",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\build_source_ledger.py"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/scripts/test_verify_industrial_admission.py",
-      "size": 10868,
-      "sha256": "6f4e3f9fd42f744f3f061fa3dbb710f3234adb46e80bff3fc7ef6e4b079cc758",
-      "gitBlobSHA": "b21e777622a5badfc4fed05a4f2a2a2298b31cc5",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\test_verify_industrial_admission.py"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/scripts/test_verify_libtv_handoff.py",
-      "size": 10669,
-      "sha256": "78662a0b772a3ec9cda7c88289e249ead99b19f2ef27e7f339a6c389afd7e282",
-      "gitBlobSHA": "3399489356b7efbd655d67d971cae65b13bf7bdc",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\test_verify_libtv_handoff.py"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/scripts/test_verify_storyboard.py",
-      "size": 7740,
-      "sha256": "9cfd315596e581bf334ebe5ae54f87da92f95e7bb6c424d245e6f59abc053a02",
-      "gitBlobSHA": "3c37cc814916093c169a8a2f1f5b2a96ed699eb0",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\test_verify_storyboard.py"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/scripts/verify_industrial_admission.py",
-      "size": 8978,
-      "sha256": "076509c9bf5a7b292cff4d550c2cbf3fe7b189039f98af255302d951765bdee8",
-      "gitBlobSHA": "16a53d2b0c15cd75e2a799018fd7f8162b9f9746",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\verify_industrial_admission.py"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/scripts/verify_libtv_handoff.py",
-      "size": 11741,
-      "sha256": "0f1f0c070c5f0cd06bf456b60798bc6611cd1734a7b0f4c68f0c1d18da44efcf",
-      "gitBlobSHA": "c49120cb3f1b685fc566dab1be778af8371c0ffd",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\verify_libtv_handoff.py"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/scripts/verify_storyboard.py",
-      "size": 20717,
-      "sha256": "93b9f25f9cc519e97feef57aada7413424c9c66ae5727c57cf3113f4a0ecc0cc",
-      "gitBlobSHA": "9416eb8940632c3e79a61bc8e4517f77d18c6bdc",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\verify_storyboard.py"
-    },
-    {
-      "path": "skills/universal-storyboard-breakdown/SKILL.md",
-      "size": 21643,
-      "sha256": "305e19324ca6c607713251e4c8f95f6b54779cf9ceb604a2eab0eccfd5aebd35",
-      "gitBlobSHA": "32b2aa3d02a784aa72121f9d415f228065e4dd3b",
-      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\SKILL.md"
-    },
-    {
-      "path": "tools/standing-maps/scripts/build_blocking_maps.py",
-      "size": 16570,
-      "sha256": "74101fa743997afe1d7581ab0a6f2c26d63e9f10d16df72572454b415e5f7fd1",
-      "gitBlobSHA": "09a5f5481b0999f67c3d02a914614581d9c3577b",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\build_blocking_maps.py"
-    },
-    {
-      "path": "tools/standing-maps/scripts/verify_scene_state.py",
-      "size": 30845,
-      "sha256": "dd7dc8203428b1876c2ad812cb41fe8c7c755d1ed43434434a2ec13d50c52d13",
-      "gitBlobSHA": "da04aa114dde7b034619986649163327c82618bf",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\verify_scene_state.py"
-    },
-    {
-      "path": "tools/standing-maps/scripts/verify_emphasis_shots.py",
-      "size": 17335,
-      "sha256": "d1d550521ff0938e9b2def32c45d307f3c367c095e20cfef8c0f1b196051223c",
-      "gitBlobSHA": "ec24e8e7e834219761152f6621e5c81482aee89f",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\verify_emphasis_shots.py"
-    },
-    {
-      "path": "tools/standing-maps/scripts/verify_timeline.py",
-      "size": 14786,
-      "sha256": "fc763f4008ad2af06b10a936528cb1c0521728618d82f4e0f195752f18dcb5f7",
-      "gitBlobSHA": "3f74efed42c09c257f5c174db6946a4c35ba40a4",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\verify_timeline.py"
-    },
-    {
-      "path": "tools/standing-maps/scripts/test_build_blocking_maps.py",
-      "size": 14872,
-      "sha256": "ac509ab1f6beb926deca0c9a5c43d0c139e48d172971aecba0b3dea76e43eaf6",
-      "gitBlobSHA": "e32e85db10314adb47fe8dc1f6ece9856a181078",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\test_build_blocking_maps.py"
-    },
-    {
-      "path": "tools/standing-maps/scripts/test_verify_scene_state.py",
-      "size": 9725,
-      "sha256": "da5892b603a10416be8d6f9389ffddb6096a5f64843c5cec24620adf7a5f62a9",
-      "gitBlobSHA": "33bd5e89f3736158ab32b035dd60da89f75a7721",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\test_verify_scene_state.py"
-    },
-    {
-      "path": "tools/standing-maps/scripts/test_verify_emphasis_shots.py",
-      "size": 8074,
-      "sha256": "acc59eff2460f0b209881ca41a6219569473d56af565959f4f8815745ca8aec6",
-      "gitBlobSHA": "5617c622e62af165e408ab95f87b6c824d1fdf4e",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\test_verify_emphasis_shots.py"
-    },
-    {
-      "path": "tools/standing-maps/scripts/test_verify_timeline.py",
-      "size": 9646,
-      "sha256": "81a2f8a67a2ccfecec35115b9c35410f3a338a0c713551c1abcd26065965e7fa",
-      "gitBlobSHA": "a98982299529b99bda6393bd992bc9a89e928b38",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\test_verify_timeline.py"
-    },
-    {
-      "path": "tools/standing-maps/references/blocking-map-prompts.md",
-      "size": 7811,
-      "sha256": "4b71eca7a00b9413e4be79879b5d406c095f9da35f7c27604932c2ab36f2e2d4",
-      "gitBlobSHA": "de60c3641e2dcfd2d322c7224ba52f56d6875960",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\references\\blocking-map-prompts.md"
-    },
-    {
-      "path": "tools/standing-maps/references/blocking-ledger.md",
-      "size": 11246,
-      "sha256": "c0f26f9863a327ed67e98035e946697292241924e2130872096969c3af280c39",
-      "gitBlobSHA": "7e0c0ddf0ebe339fa9fc36f6a2a435ca7073c94d",
-      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\references\\blocking-ledger.md"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/docs_validation.md",
-      "size": 8058,
-      "sha256": "69628a0807060c91bec4e0282e8b360e044cb42353af803b3128c9dce39b62d2",
-      "gitBlobSHA": "f3c97b4e7313606f5b1f1165022d3d2a903aeeee",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\docs_validation.md"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/docs_validation_checks.json",
-      "size": 8798,
-      "sha256": "a0709d1de5109837c58afda522ecf4da8623872d07f8efce8c51bd27c470aec5",
-      "gitBlobSHA": "039e67b21a9d6c8ccbd2e9865a195657c183a595",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\docs_validation_checks.json"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/compiler_validation.json",
-      "size": 44962,
-      "sha256": "a015cb5d872191f95f08465e3daef54617cae1edf391a82a081b6ab909515027",
-      "gitBlobSHA": "6c130d729bc8b69fc0cf6b77302ae0020b5e12c9",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\compiler_validation.json"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/independent_review.md",
-      "size": 6263,
-      "sha256": "b85e52fb76377839b9043297923b3cb6c223c80be11a24e05ea6012f2ae0793a",
-      "gitBlobSHA": "ab14c4090d9872ad728ae7dc949345dfcafd2288",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\independent_review.md"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/admission_red.txt",
-      "size": 13619,
-      "sha256": "47b7bc5131ccbd320334a0dab0e50cb774e77746bb7c71276ff82949e14ef829",
-      "gitBlobSHA": "ca595c8d2cb19025cdd959b776964a172b99c8a1",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\admission_red.txt"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/admission_green.txt",
-      "size": 122,
-      "sha256": "fa393ff6c07f572b965d2023785120be7ee9222c072e2fb90673afc56cd895b9",
-      "gitBlobSHA": "8479032bb1fe58794dde13b3aa9bbd42155587a5",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\admission_green.txt"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/admission_edge_red.txt",
-      "size": 2566,
-      "sha256": "bd6f7a2fd3ada25f7cc9da87f897182474acb8bec5140afef6a0d9868a9bee3d",
-      "gitBlobSHA": "fda241f23602ef3c6cfa4de2db6ce18e2684f321",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\admission_edge_red.txt"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/independent_green.txt",
-      "size": 844,
-      "sha256": "a477b24db7bb24e956acdee63129d18de12f764131bf4236b40e39abe763dfd0",
-      "gitBlobSHA": "cdd3975aa2289cc6104d3a1705300913b47623c0",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\independent_green.txt"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/admission_full_independent_green.txt",
-      "size": 3416,
-      "sha256": "041326b135db94854a22d553ba7af752f00a577489c8b394e12ec357b60eff8a",
-      "gitBlobSHA": "11e352c2c5087ae9754c3939cbfd9af1e71003ee",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\admission_full_independent_green.txt"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/codex_scripts_tests.txt",
-      "size": 6525,
-      "sha256": "d9261891100d617f2560566813f92ab9d31942254fbb94201aa8fbc3a001ae33",
-      "gitBlobSHA": "c93d89acb470fe8f830504ca7838b92abcc6bf5e",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\codex_scripts_tests.txt"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/standing_scripts_tests.txt",
-      "size": 22952,
-      "sha256": "2dec038d62fd3c4bbaf930ac3338ad16be6f2ab02291d3053bed5b2c2b178686",
-      "gitBlobSHA": "80a512da142c33a738a65c299c76b95bd2151ebc",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\standing_scripts_tests.txt"
-    },
-    {
-      "path": "projects/重生7-18/规则优化/20261122_R5/obsidian_sync_tests.txt",
-      "size": 778,
-      "sha256": "88b362f69e5584f265c9b4ec7008a3396d2dc98fcfc8ec9aa4ca2f8ddb51db3a",
-      "gitBlobSHA": "2cc99b4d7a86fbea673ef99f00b3715381d5924e",
-      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\obsidian_sync_tests.txt"
-    },
-    {
       "path": "AGENTS.md",
-      "size": 16214,
-      "sha256": "16312eebffc95eaadd612859ec6d78ffdf8fd6f2f7d1af060c9a2f9f12a4f26d",
-      "gitBlobSHA": "a0b965c63afc6c2397e4932b30b72bd51a7fd7cd",
-      "source": null
+      "source": "E:\\rag test\\test one\\默认分级Agent_变更记录\\20261129\\github-payload\\AGENTS.md",
+      "size": 20150,
+      "sha256": "f16d2b0fcafd8604e4086df4582000b4796d32832027ca827d4b1b711ab22108",
+      "gitBlobSHA": "be2a610cc75d7f5ce3b0c899c01f3fa6f1a26314",
+      "binary": false
     },
     {
       "path": "README.md",
-      "size": 1994,
-      "sha256": "df90184b7b3fe6db5d9d70bceb16aec15b9d39ecb226921cb36bbde6e371326c",
-      "gitBlobSHA": "f6b9fc8a00ce1b3a2a4ca0c226125eabab844cc2",
-      "source": null
+      "source": "E:\\rag test\\test one\\默认分级Agent_变更记录\\20261129\\github-payload\\README.md",
+      "size": 2878,
+      "sha256": "3e1d2ff501a5907dab67e938ca8c9b7b676d62fd0d072509b47d34a56d493619",
+      "gitBlobSHA": "51a84e741cf94b320bc9ac07729ca1aa09bc9128",
+      "binary": false
     },
     {
-      "path": "workflows/antigravity/交接说明.md",
-      "size": 10266,
-      "sha256": "b0e1e5751e82036035135dbb77bae274773c915ef6b07134e88d2320e34cd034",
-      "gitBlobSHA": "4c62eaae51b398716536999e84b06d4b345d6d96",
-      "source": "D:\\cd with ant\\交接说明.md"
+      "path": "config/codex/AGENTS.md",
+      "source": "C:\\Users\\Administrator\\.codex\\AGENTS.md",
+      "size": 19443,
+      "sha256": "31a7cf9cc6b7edb068ae67836fab59218af5f191fedfaf20c770646f14b89fea",
+      "gitBlobSHA": "8b9e1cb4484dbedd80d8c759580428ab2acd2eaa",
+      "binary": false
     },
     {
-      "path": "workflows/antigravity/流程图.md",
-      "size": 7058,
-      "sha256": "ca860dca439b7b3d1d96dfcbc3177d475a54cc5f1cbd0b99b09eb9274c439402",
-      "gitBlobSHA": "12b84c748d2d6a208b91206de775695e01644901",
-      "source": "D:\\cd with ant\\流程图.md"
+      "path": "projects/重生7-18/工业级定稿验收标准.md",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\工业级定稿验收标准.md",
+      "size": 26645,
+      "sha256": "0b3ede87ce02b3213b2a3257eb494270c9fa65c669f618c79e0087b76805983c",
+      "gitBlobSHA": "ab96ca9d03a9dbbb266cb873a1d737d3e16d5d03",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/admission_edge_red.txt",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\admission_edge_red.txt",
+      "size": 2566,
+      "sha256": "bd6f7a2fd3ada25f7cc9da87f897182474acb8bec5140afef6a0d9868a9bee3d",
+      "gitBlobSHA": "fda241f23602ef3c6cfa4de2db6ce18e2684f321",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/admission_full_independent_green.txt",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\admission_full_independent_green.txt",
+      "size": 3416,
+      "sha256": "041326b135db94854a22d553ba7af752f00a577489c8b394e12ec357b60eff8a",
+      "gitBlobSHA": "11e352c2c5087ae9754c3939cbfd9af1e71003ee",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/admission_green.txt",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\admission_green.txt",
+      "size": 122,
+      "sha256": "fa393ff6c07f572b965d2023785120be7ee9222c072e2fb90673afc56cd895b9",
+      "gitBlobSHA": "8479032bb1fe58794dde13b3aa9bbd42155587a5",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/admission_red.txt",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\admission_red.txt",
+      "size": 13619,
+      "sha256": "47b7bc5131ccbd320334a0dab0e50cb774e77746bb7c71276ff82949e14ef829",
+      "gitBlobSHA": "ca595c8d2cb19025cdd959b776964a172b99c8a1",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/codex_scripts_tests.txt",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\codex_scripts_tests.txt",
+      "size": 6525,
+      "sha256": "d9261891100d617f2560566813f92ab9d31942254fbb94201aa8fbc3a001ae33",
+      "gitBlobSHA": "c93d89acb470fe8f830504ca7838b92abcc6bf5e",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/compiler_validation.json",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\compiler_validation.json",
+      "size": 44962,
+      "sha256": "a015cb5d872191f95f08465e3daef54617cae1edf391a82a081b6ab909515027",
+      "gitBlobSHA": "6c130d729bc8b69fc0cf6b77302ae0020b5e12c9",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/docs_validation.md",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\docs_validation.md",
+      "size": 8058,
+      "sha256": "69628a0807060c91bec4e0282e8b360e044cb42353af803b3128c9dce39b62d2",
+      "gitBlobSHA": "f3c97b4e7313606f5b1f1165022d3d2a903aeeee",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/docs_validation_checks.json",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\docs_validation_checks.json",
+      "size": 8798,
+      "sha256": "a0709d1de5109837c58afda522ecf4da8623872d07f8efce8c51bd27c470aec5",
+      "gitBlobSHA": "039e67b21a9d6c8ccbd2e9865a195657c183a595",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/independent_green.txt",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\independent_green.txt",
+      "size": 844,
+      "sha256": "a477b24db7bb24e956acdee63129d18de12f764131bf4236b40e39abe763dfd0",
+      "gitBlobSHA": "cdd3975aa2289cc6104d3a1705300913b47623c0",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/independent_review.md",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\independent_review.md",
+      "size": 6263,
+      "sha256": "b85e52fb76377839b9043297923b3cb6c223c80be11a24e05ea6012f2ae0793a",
+      "gitBlobSHA": "ab14c4090d9872ad728ae7dc949345dfcafd2288",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/obsidian_sync_tests.txt",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\obsidian_sync_tests.txt",
+      "size": 778,
+      "sha256": "88b362f69e5584f265c9b4ec7008a3396d2dc98fcfc8ec9aa4ca2f8ddb51db3a",
+      "gitBlobSHA": "2cc99b4d7a86fbea673ef99f00b3715381d5924e",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则优化/20261122_R5/standing_scripts_tests.txt",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则优化\\20261122_R5\\standing_scripts_tests.txt",
+      "size": 22952,
+      "sha256": "2dec038d62fd3c4bbaf930ac3338ad16be6f2ab02291d3053bed5b2c2b178686",
+      "gitBlobSHA": "80a512da142c33a738a65c299c76b95bd2151ebc",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则备份/20261121_agent验收执行优化/项目_工业级定稿验收标准_R2.md",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则备份\\20261121_agent验收执行优化\\项目_工业级定稿验收标准_R2.md",
+      "size": 13862,
+      "sha256": "6fe9d43fa69947c2a563bccb587238cc8066a01e97ea2248a296c9364fdf67aa",
+      "gitBlobSHA": "e9baa37aee561ce3b8043a73bae74cd8ce380dad",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则备份/20261121_返修图独立重出/项目_工业级定稿验收标准_R3.md",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则备份\\20261121_返修图独立重出\\项目_工业级定稿验收标准_R3.md",
+      "size": 20514,
+      "sha256": "1f5354102dd5dbb20504ed019244309c412c3603c58cc76cbe055d138ef1fbcd",
+      "gitBlobSHA": "26f0ad8ca2213a620b29afd1c6b285de427122c0",
+      "binary": false
+    },
+    {
+      "path": "projects/重生7-18/规则备份/20261122_agent验收执行优化_R4/项目_工业级定稿验收标准_R4.md",
+      "source": "E:\\rag test\\test one\\重生7-18_分镜交付\\规则备份\\20261122_agent验收执行优化_R4\\项目_工业级定稿验收标准_R4.md",
+      "size": 21507,
+      "sha256": "23a161a1274bf8b441bc165f7460e9b3cf925ebe247770e59eb33dc9ca674093",
+      "gitBlobSHA": "b035f3ef305a36fcc84ab926c8185ab7e70e914f",
+      "binary": false
+    },
+    {
+      "path": "skills/chaifen-fenjing-30s/SKILL.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\chaifen-fenjing-30s\\SKILL.md",
+      "size": 45516,
+      "sha256": "f25ea89fe01149760f536203297600159b94d0d977f465fdaaa4661c167a9b86",
+      "gitBlobSHA": "6c897c8ca20e91cbd0dd4a8e45b3caa91678b33a",
+      "binary": false
+    },
+    {
+      "path": "skills/chaifen-fenjing-30s/references/rag-retrieval.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\chaifen-fenjing-30s\\references\\rag-retrieval.md",
+      "size": 1859,
+      "sha256": "1584ba4743f0036163efe674e60953a254d5b2107dec7e1d270f53ca03f34e27",
+      "gitBlobSHA": "71ec5603bb729440691517ecb4e7b7dab8ac849d",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/SKILL.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\SKILL.md",
+      "size": 39550,
+      "sha256": "69a5198df2e5af1400c88dbacf223cff2681db040d1b89446a20b5b334ee05e5",
+      "gitBlobSHA": "9ee385a88f991f406bd59cc4938ba9bacad83d7f",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/agents/openai.yaml",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\agents\\openai.yaml",
+      "size": 395,
+      "sha256": "6688c06654ed77d1933004712107b98cb7b808ee350d4926a57bcdbee7872407",
+      "gitBlobSHA": "a8b1dfe073d2f84e0dd7e0bfdcb1cd88c66f2d2e",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/canvas/generic-canvas-blueprint.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\canvas\\generic-canvas-blueprint.md",
+      "size": 5853,
+      "sha256": "4d2df8370c907d5e7fbe2630370ffc8a1f0b7b063a1614a979031b4abd7031e3",
+      "gitBlobSHA": "21c26927dfad8e1f071c663b914fcaa7210460f1",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/anti-slop-system.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\anti-slop-system.md",
+      "size": 7954,
+      "sha256": "ef0ebae6b439c49563d07790536d6aa57f577d36f7e9be06e04d8cff2a5409d1",
+      "gitBlobSHA": "8e447ff8c070613e694a3afa03d273308b866b13",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/integration-rules.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\integration-rules.md",
+      "size": 7347,
+      "sha256": "45f5e0c985d8cec79c649d9263dde3cee622fe18a0585c34c9a1789339b5ae01",
+      "gitBlobSHA": "d1f87e45e8c62595aa6fe78417a7e4aa316db6cf",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/look-card-and-transfer.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\look-card-and-transfer.md",
+      "size": 3947,
+      "sha256": "d80f186b9fbd03e3af00be86e811bf699fd88595acc247aa7dda7cfedc5162bd",
+      "gitBlobSHA": "2ea79fccfdf64361867e896c031be6e76c8ebbed",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/model-adapters.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\model-adapters.md",
+      "size": 4277,
+      "sha256": "3ab0e84aa717998682b335572c6b4f6de40136541189b61384bea256dd1dc7d1",
+      "gitBlobSHA": "ab41431bd906dcb06054f8cfa58f956172ab39ea",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/params-reference.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\params-reference.md",
+      "size": 22139,
+      "sha256": "e69388d2acc4c2f7df5b1570f95303bb7c5b42a325ea72f7c9598c4c2d4ba808",
+      "gitBlobSHA": "9cf00c8737aaa7fafb83fa4df150eceb9620585c",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/presets-reference.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\presets-reference.md",
+      "size": 29246,
+      "sha256": "899b5df5cf6fa419545afc5747132bbf6d6e8ddf40f47c4bab509303ede958a5",
+      "gitBlobSHA": "87bdd866e31ff76f8f7c9899592e623dcd266890",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/recipes-reference.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\recipes-reference.md",
+      "size": 3252,
+      "sha256": "6761290d33d74916d58a09c20c1617aab3763b8db123c155258d066492394116",
+      "gitBlobSHA": "b9d1c96137d4104a198f37a5ac1278ace13bf06a",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/scene-shot-prompt-grammar.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\scene-shot-prompt-grammar.md",
+      "size": 8054,
+      "sha256": "f7c65ef63d04a28104776bfffa69db0de58f591852cf4c612dd118b3f45a9a6e",
+      "gitBlobSHA": "c96e58ce852faa95cdfff4d3333300863f599611",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/cinematic/style-amplification.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\cinematic\\style-amplification.md",
+      "size": 8095,
+      "sha256": "83bdc21aa5c3dc63a942a480a87b0cae5927a276c4a45095bc2e78fe7a83dd3c",
+      "gitBlobSHA": "97e098733a5235ba0d35e96aca2e7c7747ec6724",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/production/asset-taxonomy-and-profiles.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\asset-taxonomy-and-profiles.md",
+      "size": 6740,
+      "sha256": "95d1c54be28034e1439340b29208e96182807a63c52789e6b163bd5f5c707fd5",
+      "gitBlobSHA": "f89b84b64d45c4a3edec8ca92e62789e2ae23d72",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/production/character-costume-workflow.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\character-costume-workflow.md",
+      "size": 5910,
+      "sha256": "1b080b06ec2a32bdb8172d30441d3f83f17e9d11c87885f6da665dc0708e5267",
+      "gitBlobSHA": "86eb471924aa51431d15ec9f2d679930f8dd062b",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/production/codex-image-generation.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\codex-image-generation.md",
+      "size": 4492,
+      "sha256": "bbc73e1078ca6d8282d6cbd17afa197caa14e4774ff773021a014020a92cd5f6",
+      "gitBlobSHA": "1df0c0deddae38720f90ebd5b5d65dd377675b37",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/production/director-intake-and-creative-baseline.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\director-intake-and-creative-baseline.md",
+      "size": 3691,
+      "sha256": "fa70ee88070362bd383381810040b10ea6a0443ef9f09382890888ef3a087776",
+      "gitBlobSHA": "5c2ed97f6ed8b819765e337a97f44b0c5c57760d",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/production/emotion-curve.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\emotion-curve.md",
+      "size": 2455,
+      "sha256": "f6cfc98a10099434e980228bee292650c127e2bac4fd7734529cb9f4000d1889",
+      "gitBlobSHA": "502f0a606b3dcfcdb853468fa1719f9b51165351",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/production/output-templates.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\output-templates.md",
+      "size": 2924,
+      "sha256": "dafa95f92f0951d02f57a4953e7e534fd19a7e3ef247212700f7d3a7de445531",
+      "gitBlobSHA": "2ae1dbedd82b74a1aaa581cb6707ffe4b8147379",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/production/prompt-document-compiler.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\prompt-document-compiler.md",
+      "size": 5314,
+      "sha256": "6a61cf2e82fb5c9e69bc7f6685b34685a42ba92e28e9cf73c6ac45df47e3fb99",
+      "gitBlobSHA": "a034af87ee158d2bb8ab69bd910d10aa14334cf1",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/production/prop-dossier-mode.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\production\\prop-dossier-mode.md",
+      "size": 3318,
+      "sha256": "180b12332e6688febb548dabf7b01254afb29fba3ec7027928629b583d28034b",
+      "gitBlobSHA": "860184041d78fbb9ec8567c88ed7487265bba30f",
+      "binary": false
+    },
+    {
+      "path": "skills/script-visual-asset-compiler/references/rag-retrieval.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\资产提取2\\references\\rag-retrieval.md",
+      "size": 1790,
+      "sha256": "82f3dbb1357d21d1ae4264ee3333e8c5e0654b90bcbbc3fa954e2fa2184cbb5e",
+      "gitBlobSHA": "20ad4bd36e5140b69a649876d3dc65458b1e2ca3",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/SKILL.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\SKILL.md",
+      "size": 21939,
+      "sha256": "770a22d9a763c12262826d04b0f77d80293eb6eea578fbde7b53fbd570c36ae8",
+      "gitBlobSHA": "6ada3179a5325a49dc6d665555a7bc2dce40c77e",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/agents/openai.yaml",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\agents\\openai.yaml",
+      "size": 563,
+      "sha256": "4afb4b2d6e778ea1522fe72270c223b302ed8f39612c6765c244354264fc6c80",
+      "gitBlobSHA": "4ba6f03d1d3b879eb4dfccc7d250b8d86ebd9a60",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/antigravity-review.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\antigravity-review.md",
+      "size": 13771,
+      "sha256": "bbcb1523408f9953c7278fc80655d1bb36817ca1f4fe2515a6d5758d684d2708",
+      "gitBlobSHA": "5be77a3205c163077f776e89b093a8acee45a901",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/aspect-ratio-and-composition.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\aspect-ratio-and-composition.md",
+      "size": 8335,
+      "sha256": "f55a8a178063a289e9d9f317badc0e50f7293e910d1759a65cd364454c89f0ce",
+      "gitBlobSHA": "45c6ac4ac396699e90b1f13596df6918fd39362e",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/codex-background-pipeline.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\codex-background-pipeline.md",
+      "size": 6639,
+      "sha256": "35d1f44a65f12b1073a651979655fa981cc94366de1a409376399224e2808793",
+      "gitBlobSHA": "0c5ebb8713f90673e68b6b0f067944ea8e2f2631",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/final-delivery-format.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\final-delivery-format.md",
+      "size": 15843,
+      "sha256": "5917f7f11fc8aa918abf20f45e33fac496a0d3df8f2b375ade79d5c8d2b6dd2d",
+      "gitBlobSHA": "dc1069406c8ee08c0baa2c2f89c7350abd1ca1ba",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/full-script-mode.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\full-script-mode.md",
+      "size": 28806,
+      "sha256": "45c154a7eacd18d33e0b0d8f765d702181dd45cc42a4b3eea03d388ea4c64b8e",
+      "gitBlobSHA": "322e159f5b7fed6caabd7219a61fef3183601c53",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/global-asset-control.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\global-asset-control.md",
+      "size": 28942,
+      "sha256": "50bb214f7aea4ae1489de67e597e9d5465fce423810721b8beea67adec89507d",
+      "gitBlobSHA": "27628d9fa620971a6079b090725813c9a0b2fe3d",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/industrial-admission.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\industrial-admission.md",
+      "size": 7244,
+      "sha256": "a2065510f32c1e402cd280af70608df0ad3ddedbd490fe569cbd1351e6cbcb7d",
+      "gitBlobSHA": "d2c10877a3823c51a95d066656eb0a823daf4aff",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/lark-base-asset-delivery.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\lark-base-asset-delivery.md",
+      "size": 8706,
+      "sha256": "775f6063d6dbc2a70d2a7849f2bdcda75e90463aa8b2bd47c97642ff13c41301",
+      "gitBlobSHA": "74762e4bbcaf7659d0c08091473f56c7db56f888",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/libtv-cli-delivery.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\libtv-cli-delivery.md",
+      "size": 15556,
+      "sha256": "e4b6ec537c4c3b08325b2da4ae8de668a80fb9d467c653c50438f914f69d35d1",
+      "gitBlobSHA": "bb12c0a2f7cd3843319414519196dc7530a05d4b",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/lighting-and-color-optimization.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\lighting-and-color-optimization.md",
+      "size": 8180,
+      "sha256": "437a16522ba1157273bd23837876aeddc7e0922223fe58bb3f7a6c6e5fac127a",
+      "gitBlobSHA": "a28d03f1d730bd0c2f82db6109f1241960410644",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/long-text-workflow.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\long-text-workflow.md",
+      "size": 19650,
+      "sha256": "e72a6ed6050945ad01d90e29ebb9bbfd747b29b698fd5bbce7309f3165340ccc",
+      "gitBlobSHA": "3ebc6fc562007483070e42cebd7a5e3d4083d281",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/microexpression-and-emotion-intensity.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\microexpression-and-emotion-intensity.md",
+      "size": 18695,
+      "sha256": "8ed87eec1a99b81a3a8ab26596622d118aad37e21356ffced221f3c93012650d",
+      "gitBlobSHA": "310841c1872426006afcb5ac8ab5164271964d05",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/narrative-evidence-and-state.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\narrative-evidence-and-state.md",
+      "size": 6387,
+      "sha256": "b0c45e5d79aa5a5629205e08749ade23991228d20a0efcb4b56807d921d55a15",
+      "gitBlobSHA": "ba01314700b2d295b0542fd6bc761b5094204e26",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/review-mechanisms.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\review-mechanisms.md",
+      "size": 34149,
+      "sha256": "3600d4a46e62c124025ff858b1601fc78f360d0f6f19db4f7c4ba144bbbc3851",
+      "gitBlobSHA": "58cf04e5063b69144927df9bde06de5e67394a6f",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/shot-space-checks.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\shot-space-checks.md",
+      "size": 8191,
+      "sha256": "7deba6296ecb31494888967389cee74b0a18becfa6a5a068f2821c4e4bf04ca7",
+      "gitBlobSHA": "2301249f1b9896a0ef025fd0e9dcf0479376ff39",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/source-text-and-shot-rules.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\source-text-and-shot-rules.md",
+      "size": 68748,
+      "sha256": "e626cce8919cfc4c8ef3a615558db92e555ad4809daded73b370a1cd05e4ab2f",
+      "gitBlobSHA": "b789e877ea22df4ebd2d747d950ab04abe2ca0c7",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/storyboard-contract.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\storyboard-contract.md",
+      "size": 32484,
+      "sha256": "294389242a937c2af5c2e863567e62fa4b203c2ea681c4d78866f750effb6e27",
+      "gitBlobSHA": "fdb4716b18129b6a7e8f2bbeee7f4b7deaf9b2ac",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/two-round-delivery.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\two-round-delivery.md",
+      "size": 27556,
+      "sha256": "d491923968a4a101e7870b25ecc1f1b939fec9b75695cdf04ba14e5720f95b80",
+      "gitBlobSHA": "5aec0980ea19d41e0569e1bbdf8bd0b6fe3e0bcb",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/references/video-texture-style-options.md",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\references\\video-texture-style-options.md",
+      "size": 8527,
+      "sha256": "a14a2898c8c7f35abf6d5e5f8dc3288e67771c002e8ad8dce92a76669241b803",
+      "gitBlobSHA": "f2e69451ac5944079b5f993c82a4380325bb8903",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/scripts/build_source_ledger.py",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\build_source_ledger.py",
+      "size": 12313,
+      "sha256": "f86186be6e84928e4cdfe20411fdb3cd9f35ba6da20d82fe3e773058acd98e35",
+      "gitBlobSHA": "c41890c2b415b25b8e57d695f75f074ec35b35a1",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/scripts/test_verify_industrial_admission.py",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\test_verify_industrial_admission.py",
+      "size": 10868,
+      "sha256": "6f4e3f9fd42f744f3f061fa3dbb710f3234adb46e80bff3fc7ef6e4b079cc758",
+      "gitBlobSHA": "b21e777622a5badfc4fed05a4f2a2a2298b31cc5",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/scripts/test_verify_libtv_handoff.py",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\test_verify_libtv_handoff.py",
+      "size": 10669,
+      "sha256": "78662a0b772a3ec9cda7c88289e249ead99b19f2ef27e7f339a6c389afd7e282",
+      "gitBlobSHA": "3399489356b7efbd655d67d971cae65b13bf7bdc",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/scripts/test_verify_storyboard.py",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\test_verify_storyboard.py",
+      "size": 7740,
+      "sha256": "9cfd315596e581bf334ebe5ae54f87da92f95e7bb6c424d245e6f59abc053a02",
+      "gitBlobSHA": "3c37cc814916093c169a8a2f1f5b2a96ed699eb0",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/scripts/verify_industrial_admission.py",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\verify_industrial_admission.py",
+      "size": 8978,
+      "sha256": "076509c9bf5a7b292cff4d550c2cbf3fe7b189039f98af255302d951765bdee8",
+      "gitBlobSHA": "16a53d2b0c15cd75e2a799018fd7f8162b9f9746",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/scripts/verify_libtv_handoff.py",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\verify_libtv_handoff.py",
+      "size": 11741,
+      "sha256": "0f1f0c070c5f0cd06bf456b60798bc6611cd1734a7b0f4c68f0c1d18da44efcf",
+      "gitBlobSHA": "c49120cb3f1b685fc566dab1be778af8371c0ffd",
+      "binary": false
+    },
+    {
+      "path": "skills/universal-storyboard-breakdown/scripts/verify_storyboard.py",
+      "source": "C:\\Users\\Administrator\\.codex\\skills\\universal-storyboard-breakdown\\scripts\\verify_storyboard.py",
+      "size": 20717,
+      "sha256": "93b9f25f9cc519e97feef57aada7413424c9c66ae5727c57cf3113f4a0ecc0cc",
+      "gitBlobSHA": "9416eb8940632c3e79a61bc8e4517f77d18c6bdc",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/DEFAULT_WORKFLOW.md",
+      "source": "D:\\cd with ant\\pipeline\\DEFAULT_WORKFLOW.md",
+      "size": 6639,
+      "sha256": "35d1f44a65f12b1073a651979655fa981cc94366de1a409376399224e2808793",
+      "gitBlobSHA": "0c5ebb8713f90673e68b6b0f067944ea8e2f2631",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/README.md",
+      "source": "D:\\cd with ant\\pipeline\\README.md",
+      "size": 6827,
+      "sha256": "3ab67d1db5898eb6ab38c8365eb1938472df9c423922a8600fe140819b28b58e",
+      "gitBlobSHA": "71f1be79d84081ff03445e1b8b412ce732144519",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/codex-group-pipeline.zip",
+      "source": "E:\\rag test\\test one\\默认分级Agent_部署包\\codex-group-pipeline.zip",
+      "size": 191440,
+      "sha256": "026ce9164daaf6aa467237d6f455ced2b9bd8ec00a4bbb7c5fce8616f400e8d0",
+      "gitBlobSHA": "1be383c2e9df02923f1aa769e0e31bccda83792a",
+      "binary": true
+    },
+    {
+      "path": "tools/codex-group-pipeline/codex_worker.py",
+      "source": "D:\\cd with ant\\pipeline\\codex_worker.py",
+      "size": 25858,
+      "sha256": "2bcd8b5a2ab8da2792c8e531f3ad64e36837c49b24964e59f7252e4a69645e1a",
+      "gitBlobSHA": "3bda33272e0d997a144250db17278e561d62992e",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/controller.py",
+      "source": "D:\\cd with ant\\pipeline\\controller.py",
+      "size": 34677,
+      "sha256": "48892444dabcdf9342d86c87e6a3634d4282ad1c09daadc0dab91c33a715580d",
+      "gitBlobSHA": "78b83a3c1740d88dd1e83bc61926c1c79a982d78",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/export_bundle.py",
+      "source": "D:\\cd with ant\\pipeline\\export_bundle.py",
+      "size": 9317,
+      "sha256": "e13cebd1ae0936209f50b03cf0f1cd81d97b6d83cf20d2ad596fba9ca25cfdf7",
+      "gitBlobSHA": "520768dd892254be141eb11d009a082a189a239e",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/manage_pipeline.ps1",
+      "source": "D:\\cd with ant\\pipeline\\manage_pipeline.ps1",
+      "size": 4179,
+      "sha256": "246a771c2c36dc00471b81cf9e998e7b994cd113e2f0f21453f4ddf3d64a95a7",
+      "gitBlobSHA": "66f1731ee42c449a0cfc44bba6b0203e0853dace",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/package-manifest.json",
+      "source": "E:\\rag test\\test one\\默认分级Agent_部署包\\manifest.json",
+      "size": 4529,
+      "sha256": "bc308c22d230a4e28f6b7864971e015592b931920b7d0060ef296f9776453586",
+      "gitBlobSHA": "6be3f358214fd68017dbc914baf39f94a06ac374",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/preflight.py",
+      "source": "D:\\cd with ant\\pipeline\\preflight.py",
+      "size": 2341,
+      "sha256": "3fbe27268876456ffa31947a45ddfe04e28d1a744609370e511830f9f9ffdf73",
+      "gitBlobSHA": "eb7a052f36234bb586d7a47d5e9dcb3f8b325348",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/register_project.py",
+      "source": "D:\\cd with ant\\pipeline\\register_project.py",
+      "size": 6036,
+      "sha256": "822a9d9b7e344657e0e799a5ae24c99a9e8163137d06f91cff69adad7829f4de",
+      "gitBlobSHA": "38cdc26787a5678aa9efbbea752d34c069de4674",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/templates/config.example.json",
+      "source": "D:\\cd with ant\\pipeline\\templates\\config.example.json",
+      "size": 684,
+      "sha256": "f540b2645cf1506877f59c2b6a6deca9fa0127a48abf2761112a28985443cfb0",
+      "gitBlobSHA": "d883fdc49e59f402cf0e9a19dbf9d9dbd5acd388",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/templates/job.example.json",
+      "source": "D:\\cd with ant\\pipeline\\templates\\job.example.json",
+      "size": 581,
+      "sha256": "51bacc0769156ca92471acc331f3ad69f0fc0df274c1fc38bdc3b218ddc3f5ee",
+      "gitBlobSHA": "4cf9c90d15ff29c10f7f59065360003025789d02",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/templates/project.example.json",
+      "source": "D:\\cd with ant\\pipeline\\templates\\project.example.json",
+      "size": 1046,
+      "sha256": "3e553ac08fc310d3860f06f330bb6203b1c500508a06771723ab711f11b8562a",
+      "gitBlobSHA": "4cfcb5fe63158b760c7d7a4c9cbdff883dee495d",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/test_codex_worker.py",
+      "source": "D:\\cd with ant\\pipeline\\test_codex_worker.py",
+      "size": 10996,
+      "sha256": "7ebdc831991bdb40620959f2010f06be05c2a3a69fd1e7736b00dd7ac006e19a",
+      "gitBlobSHA": "40bf8fda848d78db4d2b83e8c8f26ec4ecbd0501",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/test_controller.py",
+      "source": "D:\\cd with ant\\pipeline\\test_controller.py",
+      "size": 31164,
+      "sha256": "81996331f68e78272915fa6a11aff0c5df90953e5ed43afbf10029d9c2d4fc54",
+      "gitBlobSHA": "98ced08e0b8b3d7e5b7c6a49a585941ebb82fd01",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/test_export_bundle.py",
+      "source": "D:\\cd with ant\\pipeline\\test_export_bundle.py",
+      "size": 6932,
+      "sha256": "f4a0bc69098aff5af6a0e81b8946da7f289e91b1a769eed16864a9982914d46c",
+      "gitBlobSHA": "260671cec4cb76a7f59d82f22201e03a2c76f0e0",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/test_register_project.py",
+      "source": "D:\\cd with ant\\pipeline\\test_register_project.py",
+      "size": 3047,
+      "sha256": "8791851853bf26500f9e1e82c03c27060c91d86a55ef15f66bfd1c1bb9ffb353",
+      "gitBlobSHA": "bfeca4a1600d6fbc89e922edd6562bfc09b69975",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/test_toolchain.py",
+      "source": "D:\\cd with ant\\pipeline\\test_toolchain.py",
+      "size": 12682,
+      "sha256": "e373dc96307e231b35bf3e81d66619f0074e6ddccabaa9705de8a84db1029905",
+      "gitBlobSHA": "874d9f4ec671665d04356ae4255ff976e78e8f5b",
+      "binary": false
+    },
+    {
+      "path": "tools/codex-group-pipeline/toolchain.py",
+      "source": "D:\\cd with ant\\pipeline\\toolchain.py",
+      "size": 19389,
+      "sha256": "b2244914168b804f94af7d59cb5cccaeafd409fa79bc59ad5d08ec2c03e9e033",
+      "gitBlobSHA": "4e29c997af48634a15da169582c68ee502ccaed3",
+      "binary": false
+    },
+    {
+      "path": "tools/obsidian-sync/source_sync.py",
+      "source": "E:\\Wl rag\\project\\codex-obsidian-sync\\source_sync.py",
+      "size": 7614,
+      "sha256": "f373ac8fca03ebfaffa9c5130bca7f6266e9797919b713e0725d598271e6c9f3",
+      "gitBlobSHA": "3287120ab500c5e23814067b2b72fb311ea357e4",
+      "binary": false
+    },
+    {
+      "path": "tools/obsidian-sync/test_source_sync.py",
+      "source": "E:\\Wl rag\\project\\codex-obsidian-sync\\test_source_sync.py",
+      "size": 3651,
+      "sha256": "76f2648d9ae7cde7131391af954fe3929dd6cbb2617e01cd81bf4e67c45e04fe",
+      "gitBlobSHA": "7b6d99994a789ffa82242e7843dc7fa3acfd4084",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/references/blocking-ledger.md",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\references\\blocking-ledger.md",
+      "size": 11246,
+      "sha256": "c0f26f9863a327ed67e98035e946697292241924e2130872096969c3af280c39",
+      "gitBlobSHA": "7e0c0ddf0ebe339fa9fc36f6a2a435ca7073c94d",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/references/blocking-map-prompts.md",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\references\\blocking-map-prompts.md",
+      "size": 7811,
+      "sha256": "4b71eca7a00b9413e4be79879b5d406c095f9da35f7c27604932c2ab36f2e2d4",
+      "gitBlobSHA": "de60c3641e2dcfd2d322c7224ba52f56d6875960",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/scripts/build_blocking_maps.py",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\build_blocking_maps.py",
+      "size": 16570,
+      "sha256": "74101fa743997afe1d7581ab0a6f2c26d63e9f10d16df72572454b415e5f7fd1",
+      "gitBlobSHA": "09a5f5481b0999f67c3d02a914614581d9c3577b",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/scripts/test_build_blocking_maps.py",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\test_build_blocking_maps.py",
+      "size": 14872,
+      "sha256": "ac509ab1f6beb926deca0c9a5c43d0c139e48d172971aecba0b3dea76e43eaf6",
+      "gitBlobSHA": "e32e85db10314adb47fe8dc1f6ece9856a181078",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/scripts/test_verify_emphasis_shots.py",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\test_verify_emphasis_shots.py",
+      "size": 8074,
+      "sha256": "acc59eff2460f0b209881ca41a6219569473d56af565959f4f8815745ca8aec6",
+      "gitBlobSHA": "5617c622e62af165e408ab95f87b6c824d1fdf4e",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/scripts/test_verify_scene_state.py",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\test_verify_scene_state.py",
+      "size": 9725,
+      "sha256": "da5892b603a10416be8d6f9389ffddb6096a5f64843c5cec24620adf7a5f62a9",
+      "gitBlobSHA": "33bd5e89f3736158ab32b035dd60da89f75a7721",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/scripts/test_verify_timeline.py",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\test_verify_timeline.py",
+      "size": 9646,
+      "sha256": "81a2f8a67a2ccfecec35115b9c35410f3a338a0c713551c1abcd26065965e7fa",
+      "gitBlobSHA": "a98982299529b99bda6393bd992bc9a89e928b38",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/scripts/verify_emphasis_shots.py",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\verify_emphasis_shots.py",
+      "size": 17335,
+      "sha256": "d1d550521ff0938e9b2def32c45d307f3c367c095e20cfef8c0f1b196051223c",
+      "gitBlobSHA": "ec24e8e7e834219761152f6621e5c81482aee89f",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/scripts/verify_scene_state.py",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\verify_scene_state.py",
+      "size": 30845,
+      "sha256": "dd7dc8203428b1876c2ad812cb41fe8c7c755d1ed43434434a2ec13d50c52d13",
+      "gitBlobSHA": "da04aa114dde7b034619986649163327c82618bf",
+      "binary": false
+    },
+    {
+      "path": "tools/standing-maps/scripts/verify_timeline.py",
+      "source": "E:\\Wl rag\\project\\universal-storyboard-breakdown\\scripts\\verify_timeline.py",
+      "size": 14786,
+      "sha256": "fc763f4008ad2af06b10a936528cb1c0521728618d82f4e0f195752f18dcb5f7",
+      "gitBlobSHA": "3f74efed42c09c257f5c174db6946a4c35ba40a4",
+      "binary": false
     },
     {
       "path": "workflows/antigravity/交接清单_模板.md",
-      "size": 10471,
-      "sha256": "51f9c5cf1cb0c5eaf41200b282b71aff51eb1f76b72a70c284c5ca0bec5efc15",
-      "gitBlobSHA": "8fa7f1ad2901ee16d18e8b650fd5ff1e7d72cf8e",
-      "source": "D:\\cd with ant\\交接清单_模板.md"
+      "source": "D:\\cd with ant\\交接清单_模板.md",
+      "size": 14134,
+      "sha256": "8355898d4261f51776dff45d17a90fb9c1942e394f4c51aa654f7a7a155dbf94",
+      "gitBlobSHA": "224b17622cc25c9fb479fd59a10b929ab79aa2f1",
+      "binary": false
+    },
+    {
+      "path": "workflows/antigravity/交接说明.md",
+      "source": "D:\\cd with ant\\交接说明.md",
+      "size": 16294,
+      "sha256": "ee8f610e2135e27c944a8dbb5434094f8e77cfdd8dddab9c1e02cbea45917057",
+      "gitBlobSHA": "f7728862dab9735f87eb074a008911c80a3a1a0f",
+      "binary": false
+    },
+    {
+      "path": "workflows/antigravity/流程图.md",
+      "source": "D:\\cd with ant\\流程图.md",
+      "size": 9277,
+      "sha256": "ed5e54df2d1756bd4d561f86ce861e8dfd3771c238b04f5dbf3e198dfff76f38",
+      "gitBlobSHA": "ffed3c4d85041fcebbe202bae2e40c30f21c85c8",
+      "binary": false
     }
   ],
   "policy": "Preserve original source bytes and historical acceptance. Only managed rules, tools, dependencies and validation records are synchronized.",
-  "automaticWritePermissionGateDeployed": false,
+  "automaticWritePermissionGateDeployed": true,
   "localPrewriteCheckerImplemented": true,
   "videoGenerated": false,
-  "defaultWorkflow": "Codex production and repair; Antigravity independent map-prompt review before nonempty node writes",
+  "defaultWorkflow": "All new projects: register own sources and trusted adapter; fresh per-group Codex author/repair; program orchestration; genuine Ant review; production gate; exact readback; no video generation",
   "realExternalReceiptAndMatchingInputVersionsRequired": true,
-  "AntigravityAutomaticallyConnected": false,
-  "syncScope": "Declared skill/rule/project-standard/tool sources and three handoff documents; no screenplay or generated media. Local RAG indexes/models are not uploaded."
+  "AntigravityAutomaticallyConnected": true,
+  "syncScope": "Declared source rules/skills, public pipeline code/templates/archive, explicit Obsidian sync code and handoff docs; exclude live configs, auth/signing material, runtime evidence, project scripts and media.",
+  "automaticWritePermissionGateScope": "Controlled Codex pipeline only; no global MCP/CLI isolation",
+  "pipelineDeployed": true,
+  "pipelineRelease": "20261129-r3",
+  "projectSpecificAdaptersRequired": true,
+  "tokenSavingsVerified": false
 }

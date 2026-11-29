@@ -29,6 +29,8 @@ description: Convert Chinese short-drama scripts into video-generation prompts g
 
 常规短剧制作默认由 Codex 负责全部获授权的资产、站位图、音频和完整视频提示词制作、自检与返修，Antigravity 负责独立审核；执行[Codex 制作与 Antigravity 独立审核](<C:/Users/Administrator/.codex/skills/universal-storyboard-breakdown/references/antigravity-review.md>)。向新建或已有视频节点写入非空正文前，必须取得绑定本组及当前输入版本/hash 的真实 PASS，并核对实际拟引用；缺证、未审或 FAIL 时不写正文，空占位节点按本次授权处理。用户明确只做站位图、另定分工或只要本地草稿时，以本次要求为准；纯问答不触发外部审核，视频默认不生成。
 
+本流程对所有新项目采用[默认按组后台制作与Antigravity审核](<C:/Users/Administrator/.codex/skills/universal-storyboard-breakdown/references/codex-background-pipeline.md>)：项目单独登记、按组短任务制作，程序负责固定校验/等待/门禁/写回回读；不得沿用示例项目硬编码或旧PASS，原有制作契约和本次授权范围不变。
+
 ## 验收依据与执行边界
 
 开始拆分、资产回图返修或节点交付前，先按[项目验收标准与职责](<C:/Users/Administrator/.codex/skills/universal-storyboard-breakdown/references/two-round-delivery.md#项目验收标准与职责>)定位并读取当前项目已确认的验收标准。项目标准负责准入条件，本技能负责生成方法，两轮流程负责交接；已核对的剧情、台词、时长、画幅与完整模板继续适用。没有另行提供项目标准的任务，执行本技能原有检查，不套用其他项目的数值和范围。

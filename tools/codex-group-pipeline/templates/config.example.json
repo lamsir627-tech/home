@@ -1,0 +1,17 @@
+{
+  "schemaVersion":1,
+  "stateDir":"D:/cd with ant/pipeline/.state",
+  "queueDir":"D:/cd with ant/pipeline/queue",
+  "projectsDir":"D:/cd with ant/pipeline/projects",
+  "toolchainManifest":"D:/cd with ant/pipeline/replace-with-verified-toolchain-lock.json",
+  "adapterPath":"D:/replace-with-reviewed-default-adapter.py",
+  "pythonExecutable":"E:/Wl rag/project/.venv-bge/Scripts/python.exe",
+  "codexExecutable":"C:/replace-with-installed-codex.exe",
+  "dreaminaExecutable":"C:/Users/Administrator/bin/dreamina-canvas.exe",
+  "pollSeconds":3,
+  "reviewPollSeconds":30,
+  "stageTimeoutSeconds":900,
+  "authorTimeoutSeconds":900,
+  "reviewTimeoutSeconds":30,
+  "generateVideo":false
+}

@@ -1,0 +1,116 @@
+{
+  "files": [
+    {
+      "generated": true,
+      "relativePath": "README_DEPLOYMENT.md",
+      "sha256": "7be890ce3ec23e7b5645d7ca54348faf1f091af32a7d987d3b6cee721789ef2e",
+      "sizeBytes": 2040,
+      "sourcePath": "D:\\cd with ant\\pipeline\\export_bundle.py"
+    },
+    {
+      "relativePath": "pipeline/DEFAULT_WORKFLOW.md",
+      "sha256": "35d1f44a65f12b1073a651979655fa981cc94366de1a409376399224e2808793",
+      "sizeBytes": 6639,
+      "sourcePath": "D:\\cd with ant\\pipeline\\DEFAULT_WORKFLOW.md"
+    },
+    {
+      "relativePath": "pipeline/README.md",
+      "sha256": "3ab67d1db5898eb6ab38c8365eb1938472df9c423922a8600fe140819b28b58e",
+      "sizeBytes": 6827,
+      "sourcePath": "D:\\cd with ant\\pipeline\\README.md"
+    },
+    {
+      "relativePath": "pipeline/codex_worker.py",
+      "sha256": "2bcd8b5a2ab8da2792c8e531f3ad64e36837c49b24964e59f7252e4a69645e1a",
+      "sizeBytes": 25858,
+      "sourcePath": "D:\\cd with ant\\pipeline\\codex_worker.py"
+    },
+    {
+      "relativePath": "pipeline/controller.py",
+      "sha256": "48892444dabcdf9342d86c87e6a3634d4282ad1c09daadc0dab91c33a715580d",
+      "sizeBytes": 34677,
+      "sourcePath": "D:\\cd with ant\\pipeline\\controller.py"
+    },
+    {
+      "relativePath": "pipeline/export_bundle.py",
+      "sha256": "e13cebd1ae0936209f50b03cf0f1cd81d97b6d83cf20d2ad596fba9ca25cfdf7",
+      "sizeBytes": 9317,
+      "sourcePath": "D:\\cd with ant\\pipeline\\export_bundle.py"
+    },
+    {
+      "relativePath": "pipeline/manage_pipeline.ps1",
+      "sha256": "246a771c2c36dc00471b81cf9e998e7b994cd113e2f0f21453f4ddf3d64a95a7",
+      "sizeBytes": 4179,
+      "sourcePath": "D:\\cd with ant\\pipeline\\manage_pipeline.ps1"
+    },
+    {
+      "relativePath": "pipeline/preflight.py",
+      "sha256": "3fbe27268876456ffa31947a45ddfe04e28d1a744609370e511830f9f9ffdf73",
+      "sizeBytes": 2341,
+      "sourcePath": "D:\\cd with ant\\pipeline\\preflight.py"
+    },
+    {
+      "relativePath": "pipeline/register_project.py",
+      "sha256": "822a9d9b7e344657e0e799a5ae24c99a9e8163137d06f91cff69adad7829f4de",
+      "sizeBytes": 6036,
+      "sourcePath": "D:\\cd with ant\\pipeline\\register_project.py"
+    },
+    {
+      "relativePath": "pipeline/templates/config.example.json",
+      "sha256": "f540b2645cf1506877f59c2b6a6deca9fa0127a48abf2761112a28985443cfb0",
+      "sizeBytes": 684,
+      "sourcePath": "D:\\cd with ant\\pipeline\\templates\\config.example.json"
+    },
+    {
+      "relativePath": "pipeline/templates/job.example.json",
+      "sha256": "51bacc0769156ca92471acc331f3ad69f0fc0df274c1fc38bdc3b218ddc3f5ee",
+      "sizeBytes": 581,
+      "sourcePath": "D:\\cd with ant\\pipeline\\templates\\job.example.json"
+    },
+    {
+      "relativePath": "pipeline/templates/project.example.json",
+      "sha256": "3e553ac08fc310d3860f06f330bb6203b1c500508a06771723ab711f11b8562a",
+      "sizeBytes": 1046,
+      "sourcePath": "D:\\cd with ant\\pipeline\\templates\\project.example.json"
+    },
+    {
+      "relativePath": "pipeline/test_codex_worker.py",
+      "sha256": "7ebdc831991bdb40620959f2010f06be05c2a3a69fd1e7736b00dd7ac006e19a",
+      "sizeBytes": 10996,
+      "sourcePath": "D:\\cd with ant\\pipeline\\test_codex_worker.py"
+    },
+    {
+      "relativePath": "pipeline/test_controller.py",
+      "sha256": "81996331f68e78272915fa6a11aff0c5df90953e5ed43afbf10029d9c2d4fc54",
+      "sizeBytes": 31164,
+      "sourcePath": "D:\\cd with ant\\pipeline\\test_controller.py"
+    },
+    {
+      "relativePath": "pipeline/test_export_bundle.py",
+      "sha256": "f4a0bc69098aff5af6a0e81b8946da7f289e91b1a769eed16864a9982914d46c",
+      "sizeBytes": 6932,
+      "sourcePath": "D:\\cd with ant\\pipeline\\test_export_bundle.py"
+    },
+    {
+      "relativePath": "pipeline/test_register_project.py",
+      "sha256": "8791851853bf26500f9e1e82c03c27060c91d86a55ef15f66bfd1c1bb9ffb353",
+      "sizeBytes": 3047,
+      "sourcePath": "D:\\cd with ant\\pipeline\\test_register_project.py"
+    },
+    {
+      "relativePath": "pipeline/test_toolchain.py",
+      "sha256": "e373dc96307e231b35bf3e81d66619f0074e6ddccabaa9705de8a84db1029905",
+      "sizeBytes": 12682,
+      "sourcePath": "D:\\cd with ant\\pipeline\\test_toolchain.py"
+    },
+    {
+      "relativePath": "pipeline/toolchain.py",
+      "sha256": "b2244914168b804f94af7d59cb5cccaeafd409fa79bc59ad5d08ec2c03e9e033",
+      "sizeBytes": 19389,
+      "sourcePath": "D:\\cd with ant\\pipeline\\toolchain.py"
+    }
+  ],
+  "generateVideo": false,
+  "kind": "public-deployment-bundle",
+  "schemaVersion": 1
+}

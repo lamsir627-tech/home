@@ -1,0 +1,12 @@
+{
+  "schemaVersion":1,
+  "jobId":"replace-with-unique-group-revision-job-id",
+  "project":"replace-with-registered-project-id",
+  "group":"1-1",
+  "revision":1,
+  "requestPath":"D:/cd with ant/01_Codex交付/replace-with-real-request/review-request.json",
+  "target":{"canvasId":"replace-with-actual-canvas-id","nodeId":"replace-with-actual-node-id"},
+  "dependencies":[{"path":"D:/replace-with-actual-project-input-and-all-upstream-dependencies","sha256":"REPLACE_WITH_ACTUAL_SHA256"}],
+  "authorization":{"writeVideoPrompt":true,"generateVideo":false},
+  "generateVideo":false
+}

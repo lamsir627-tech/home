@@ -27,6 +27,8 @@ If `$cinematic-video-prompt-compiler` is available and the user also wants full 
 
 常规短剧制作默认由 Codex 负责全部获授权的资产、站位图、音频和完整视频提示词制作、自检与返修，Antigravity 负责独立审核；执行[Codex 制作与 Antigravity 独立审核](<C:/Users/Administrator/.codex/skills/universal-storyboard-breakdown/references/antigravity-review.md>)。向新建或已有视频节点写入非空正文前，必须取得绑定本组及当前输入版本/hash 的真实 PASS，并核对实际拟引用；缺证、未审或 FAIL 时不写正文，空占位节点按本次授权处理。用户明确只做站位图、另定分工或只要本地草稿时，以本次要求为准；纯问答不触发外部审核，视频默认不生成。
 
+本流程对所有新项目采用[默认按组后台制作与Antigravity审核](<C:/Users/Administrator/.codex/skills/universal-storyboard-breakdown/references/codex-background-pipeline.md>)：项目单独登记、按组短任务制作，程序负责固定校验/等待/门禁/写回回读；不得沿用示例项目硬编码或旧PASS，原有制作契约和本次授权范围不变。
+
 ## Reference Files
 
 Read only the files needed for the current task:
